@@ -1,0 +1,80 @@
+body {
+    background-color: black;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: #ebe7e7;
+}
+*{
+    margin:-5;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#000;
+    color:rgb(255, 255, 255);
+    font-family:"Inter", sans-serif;
+}
+
+.hero{
+    padding:80px 5%;
+}
+
+.name{
+    font-size: clamp(48px, 7vw, 90px);
+    font-weight:850;
+    letter-spacing:-3px;
+    line-height:1;
+    margin-bottom:60px;
+}
+
+.first{
+    color:rgb(255, 255, 255);
+    display:block;
+}
+
+.last{
+    color:#FFD54A; 
+    display:block;
+}
+
+h2{
+    font-size:40px;
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+p{
+    font-size:18px;
+    color:rgb(255, 255, 255);
+    max-width:1000px;
+    line-height:1.7;
+}
+
+pre{
+    font-size:18px;
+    color:rgb(255, 255, 255);
+    max-width:1000px;
+    line-height:1.7;
+}
+
+.btn-container {
+    margin-top: -10px;
+}
+
+.linkedin-btn {
+    display: inline-block;
+    background-color: #FFD54A;
+    color: #000;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 700;
+    padding: 15px 30px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.linkedin-btn:hover {
+    background-color: #ffffff;
+    transform: translateY(-15px);
+    box-shadow: 0 10px 20px rgba(255, 213, 74, 0.2);
+}
